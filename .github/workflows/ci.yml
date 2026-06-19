@@ -18,3 +18,4 @@ jobs:
         run: pytest
       - name: Run all project demos
         run: python -m agentic_ai_masterclass.cli --project all --output-root artifacts_ci
+
